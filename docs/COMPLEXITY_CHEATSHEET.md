@@ -1,6 +1,6 @@
 # Complexity Cheat Sheet
 
-| Algorithm / operation | Typical time |
+| Algorithm / operation | Typical time | 
 |---|---:|
 | Array access by index | O(1) |
 | Linear search | O(n) |

@@ -2,7 +2,7 @@
 #include <vector>
 using namespace std;
 
-// O(1): constant work, independent of n.
+// O(1): constant work, independent of n. 
 int firstElement(const vector<int>& values) {
     if (values.empty()) return -1;
     return values[0];
